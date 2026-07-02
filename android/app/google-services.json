@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "555054754818",
+    "project_id": "jeevan-pramaan",
+    "storage_bucket": "jeevan-pramaan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:555054754818:android:0ae21192fabc97bb090b1b",
+        "android_client_info": {
+          "package_name": "com.example.jeevan_pramaan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBR65rYpsrUo9wxeDPsu5Em33iHa2zRFJA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
