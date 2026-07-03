@@ -2,6 +2,7 @@
 
 Jeevan Pramaan is a Flutter-based life certificate app that uses Firebase Authentication, front camera access, and face-blink detection to move a user from sign up to login and then into the authenticated home screen.
 
+
 ## What This Project Does
 
 - Email and password registration through Firebase Auth.

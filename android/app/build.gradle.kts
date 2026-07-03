@@ -5,6 +5,11 @@ plugins {
     id("com.google.gms.google-services")
 }
 
+configurations.configureEach {
+    exclude(group = "org.tensorflow", module = "tensorflow-lite-gpu")
+    exclude(group = "org.tensorflow", module = "tensorflow-lite-api")
+}
+
 android {
     namespace = "com.example.jeevan_pramaan"
     compileSdk = flutter.compileSdkVersion
